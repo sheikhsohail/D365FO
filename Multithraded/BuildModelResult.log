@@ -1,0 +1,8 @@
+==================================
+ExternalReference Warning: dynamics://Reference/Microsoft.Dynamics___vices.PricingEngine: Assembly 'Microsoft.Dynamics.Commerce.Runtime.Entities.AttributeBasedPricing, Version=7.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35' failed to load because it was not found.
+Compile Warning: Class Method dynamics://Class/SSHMultiThreadedService/Method/createTasks: [(12,6),(12,28)]: 'SysEntryPointAttribute' is obsolete: '"This attribute is deprecated in AX7. "'.
+Compile Warning: Class Method dynamics://Class/SSHMultiThreadedService/Method/processCustomers: [(140,6),(140,28)]: 'SysEntryPointAttribute' is obsolete: '"This attribute is deprecated in AX7. "'.
+Compile Warning: Class Method dynamics://Class/SSHMultiThreadedService/Method/calculateTaskCount: [(203,17),(203,110)]: The type conversion from 'int64' to 'int' loses range.
+==================================
+Errors: 0
+Warnings: 4

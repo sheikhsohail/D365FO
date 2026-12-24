@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Diagnostics
+  GenerationTime="2026-12-24T08:01:06.3988521+00:00">
+  <Items>
+    <Diagnostic>
+      <DiagnosticType>ExternalReference</DiagnosticType>
+      <Severity>Warning</Severity>
+      <Path>dynamics://Reference/Microsoft.Dynamics___vices.PricingEngine</Path>
+      <Moniker>AssemblyFileNotFound</Moniker>
+      <Message>Assembly 'Microsoft.Dynamics.Commerce.Runtime.Entities.AttributeBasedPricing, Version=7.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35' failed to load because it was not found.</Message>
+    </Diagnostic>
+    <Diagnostic>
+      <DiagnosticType>Compile</DiagnosticType>
+      <Severity>Warning</Severity>
+      <Path>dynamics://Class/SSHMultiThreadedService/Method/createTasks</Path>
+      <ElementType>Class Method</ElementType>
+      <Moniker>ObsoleteEntityUsageWithReason</Moniker>
+      <Line>12</Line>
+      <Column>6</Column>
+      <EndLine>12</EndLine>
+      <EndColumn>28</EndColumn>
+      <Message>'SysEntryPointAttribute' is obsolete: '"This attribute is deprecated in AX7. "'.</Message>
+    </Diagnostic>
+    <Diagnostic>
+      <DiagnosticType>Compile</DiagnosticType>
+      <Severity>Warning</Severity>
+      <Path>dynamics://Class/SSHMultiThreadedService/Method/processCustomers</Path>
+      <ElementType>Class Method</ElementType>
+      <Moniker>ObsoleteEntityUsageWithReason</Moniker>
+      <Line>140</Line>
+      <Column>6</Column>
+      <EndLine>140</EndLine>
+      <EndColumn>28</EndColumn>
+      <Message>'SysEntryPointAttribute' is obsolete: '"This attribute is deprecated in AX7. "'.</Message>
+    </Diagnostic>
+    <Diagnostic>
+      <DiagnosticType>Compile</DiagnosticType>
+      <Severity>Warning</Severity>
+      <Path>dynamics://Class/SSHMultiThreadedService/Method/calculateTaskCount</Path>
+      <ElementType>Class Method</ElementType>
+      <Moniker>TypeConversionLosesRange</Moniker>
+      <Line>203</Line>
+      <Column>17</Column>
+      <EndLine>203</EndLine>
+      <EndColumn>110</EndColumn>
+      <Message>The type conversion from 'int64' to 'int' loses range.</Message>
+    </Diagnostic>
+  </Items>
+  <Aliases />
+</Diagnostics>

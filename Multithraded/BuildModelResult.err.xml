@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Diagnostics
+  GenerationTime="2026-12-24T07:58:31.906891+00:00">
+  <Items>
+    <Diagnostic>
+      <DiagnosticType>Compile</DiagnosticType>
+      <Severity>Error</Severity>
+      <Path>dynamics://Class/SSHMultiThreadedService/Method/createTasksForCompany</Path>
+      <ElementType>Class Method</ElementType>
+      <Moniker>AssemblyMustBeReferenced</Moniker>
+      <Line>51</Line>
+      <Column>5</Column>
+      <EndLine>51</EndLine>
+      <EndColumn>38</EndColumn>
+      <Message>A reference to 'Dynamics.AX.ContactPerson, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null' is required to compile this module.</Message>
+    </Diagnostic>
+  </Items>
+  <Aliases />
+</Diagnostics>
